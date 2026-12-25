@@ -1,0 +1,7 @@
+Name = "Always Boss Challenge"
+Description = "An always-on boss challenge for Bloons TD 6."
+Version = "1.0.0"
+RepoName = "btd6-bossisalwayshere"
+RepoOwner = "ggiuggv479-sudo"
+WorksOnVersion = "58"
+DllName = "AlwaysBossChallenge.dll"
